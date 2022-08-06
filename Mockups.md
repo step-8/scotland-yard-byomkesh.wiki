@@ -1,5 +1,5 @@
 # Login page
-![login](https://user-images.githubusercontent.com/99520627/183252853-43c6e359-eda7-4fd4-b94d-bd49e83fe06c.png)
+![login (1)](https://user-images.githubusercontent.com/99520627/183253456-69cc5479-cdd0-456a-88b2-b04ce749c0cd.png)
 
 # Signup page
 ![signup](https://user-images.githubusercontent.com/99520627/183252866-55e0d58f-9494-4fb1-a91e-d423c984aa82.png)
