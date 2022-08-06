@@ -14,7 +14,7 @@
     - Taxi :taxi:
     - Bus :bus:
     - Subway :metro:
-    - Ferries ( only for Mr. X ) :ferry:
+    - Ferry ( only for Mr. X ) :ferry:
 
   - A label sheet ( for Mr. X logs )
 
