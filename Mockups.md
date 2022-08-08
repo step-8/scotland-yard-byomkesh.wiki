@@ -10,6 +10,14 @@
 # On successful login or signup (Landing page with login)
 ![landing_page_with_login](https://user-images.githubusercontent.com/99520627/183334337-a83af0f5-fc17-4486-aebd-3d03ddfd700b.png)
 
+# On host
+![on_host](https://user-images.githubusercontent.com/99520627/183338629-70f41172-c422-4b51-ba03-6ef1f7c89ea0.png)
+![on_host_players_join (1)](https://user-images.githubusercontent.com/99520627/183338849-99c16ab2-c45f-4c14-be40-4246e873e368.png)
+
+# On join
+![on_join](https://user-images.githubusercontent.com/99520627/183338890-140f5cf4-03e1-4fa4-b036-63865e8fc8d7.png)
+![on_join_of_few_players](https://user-images.githubusercontent.com/99520627/183339030-5dcb36a2-219b-4710-a264-30a56bfb7959.png)
+
 # Lobby
 ![lobby2 (3)](https://user-images.githubusercontent.com/99520627/183253866-948a33f8-71ea-4264-aca4-534c0b2447e4.png)
 
