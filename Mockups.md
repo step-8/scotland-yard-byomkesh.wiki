@@ -15,6 +15,8 @@
 ![on_host_players_join (1)](https://user-images.githubusercontent.com/99520627/183338849-99c16ab2-c45f-4c14-be40-4246e873e368.png)
 
 # On join
+![join](https://user-images.githubusercontent.com/99520627/183584626-58eb2d7c-3b92-42f2-ba2a-99e09c4c16c8.png)
+
 ![on_join](https://user-images.githubusercontent.com/99520627/183338890-140f5cf4-03e1-4fa4-b036-63865e8fc8d7.png)
 ![on_join_of_few_players](https://user-images.githubusercontent.com/99520627/183339030-5dcb36a2-219b-4710-a264-30a56bfb7959.png)
 
